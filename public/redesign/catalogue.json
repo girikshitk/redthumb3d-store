@@ -1,0 +1,186 @@
+{
+  "products": {
+    "Diorama/Charizard": {
+      "name": "Charizard",
+      "format": "Dioramas",
+      "size": "20–30 cm",
+      "image": "redesign/media/Diorama-Charizard.png"
+    },
+    "HeroFigures/Gengar": {
+      "name": "Gengar",
+      "format": "Hero Figures",
+      "size": "25–30 cm",
+      "image": "redesign/media/HeroFigures-Gengar.png"
+    },
+    "Diorama/Pikachu_Sleeping": {
+      "name": "Sleeping Pikachu",
+      "format": "Dioramas",
+      "size": "20–30 cm",
+      "image": "redesign/media/Diorama-Pikachu_Sleeping.png"
+    },
+    "Diorama/Darkarai": {
+      "name": "Darkrai",
+      "format": "Dioramas",
+      "size": "20–30 cm",
+      "image": "redesign/media/Diorama-Darkarai.png"
+    },
+    "Diorama/HoOh": {
+      "name": "Ho-Oh",
+      "format": "Dioramas",
+      "size": "20–30 cm",
+      "image": "redesign/media/Diorama-HoOh.png"
+    },
+    "Diorama/Pikachu": {
+      "name": "Pikachu",
+      "format": "Dioramas",
+      "size": "20–30 cm",
+      "image": "redesign/media/Diorama-Pikachu.png"
+    },
+    "Diorama/Rayquaza": {
+      "name": "Rayquaza",
+      "format": "Dioramas",
+      "size": "20–30 cm",
+      "image": "redesign/media/Diorama-Rayquaza.png"
+    },
+    "HeroFigures/Darkarai": {
+      "name": "Darkrai",
+      "format": "Hero Figures",
+      "size": "25–30 cm",
+      "image": "redesign/media/HeroFigures-Darkarai.png"
+    },
+    "HeroFigures/Mew": {
+      "name": "Mew",
+      "format": "Hero Figures",
+      "size": "25–30 cm",
+      "image": "redesign/media/HeroFigures-Mew.png"
+    },
+    "HeroFigures/Pikachu": {
+      "name": "Pikachu",
+      "format": "Hero Figures",
+      "size": "25–30 cm",
+      "image": "redesign/media/HeroFigures-Pikachu.png"
+    },
+    "HeroFigures/Snorlax": {
+      "name": "Snorlax",
+      "format": "Hero Figures",
+      "size": "25–30 cm",
+      "image": "redesign/media/HeroFigures-Snorlax.png"
+    },
+    "HeroFigures/Umbreon": {
+      "name": "Umbreon",
+      "format": "Hero Figures",
+      "size": "25–30 cm",
+      "image": "redesign/media/HeroFigures-Umbreon.png"
+    },
+    "MediumSizeFigures/Eevee": {
+      "name": "Eevee",
+      "format": "Medium Figures",
+      "size": "10–20 cm",
+      "image": "redesign/media/MediumSizeFigures-Eevee.png"
+    },
+    "MediumSizeFigures/Greninja": {
+      "name": "Greninja",
+      "format": "Medium Figures",
+      "size": "10–20 cm",
+      "image": "redesign/media/MediumSizeFigures-Greninja.png"
+    },
+    "MediumSizeFigures/Lugia": {
+      "name": "Lugia",
+      "format": "Medium Figures",
+      "size": "10–20 cm",
+      "image": "redesign/media/MediumSizeFigures-Lugia.png"
+    },
+    "MediumSizeFigures/Onix": {
+      "name": "Onix",
+      "format": "Medium Figures",
+      "size": "10–20 cm",
+      "image": "redesign/media/MediumSizeFigures-Onix.png"
+    },
+    "MediumSizeFigures/Zapdos": {
+      "name": "Zapdos",
+      "format": "Medium Figures",
+      "size": "10–20 cm",
+      "image": "redesign/media/MediumSizeFigures-Zapdos.png"
+    },
+    "Miniatures/Ditto": {
+      "name": "Ditto",
+      "format": "Miniatures",
+      "size": "5–7 cm",
+      "image": "redesign/media/Miniatures-Ditto.png"
+    },
+    "Miniatures/Jigglypuff": {
+      "name": "Jigglypuff",
+      "format": "Miniatures",
+      "size": "5–7 cm",
+      "image": "redesign/media/Miniatures-Jigglypuff.png"
+    },
+    "Miniatures/Psyduck": {
+      "name": "Psyduck",
+      "format": "Miniatures",
+      "size": "5–7 cm",
+      "image": "redesign/media/Miniatures-Psyduck.png"
+    },
+    "Miniatures/Squirtle": {
+      "name": "Squirtle",
+      "format": "Miniatures",
+      "size": "5–7 cm",
+      "image": "redesign/media/Miniatures-Squirtle.png"
+    },
+    "Miniatures/eevee": {
+      "name": "Eevee",
+      "format": "Miniatures",
+      "size": "5–7 cm",
+      "image": "redesign/media/Miniatures-eevee.png"
+    },
+    "Keychains/Cubone": {
+      "name": "Cubone",
+      "format": "Keychains",
+      "size": "3–6 cm",
+      "image": "redesign/media/Keychains-Cubone.png"
+    },
+    "Keychains/Gengar": {
+      "name": "Gengar",
+      "format": "Keychains",
+      "size": "3–6 cm",
+      "image": "redesign/media/Keychains-Gengar.png"
+    },
+    "Keychains/Mimikyu": {
+      "name": "Mimikyu",
+      "format": "Keychains",
+      "size": "3–6 cm",
+      "image": "redesign/media/Keychains-Mimikyu.png"
+    },
+    "Keychains/Pokeball": {
+      "name": "Poké Ball",
+      "format": "Keychains",
+      "size": "3–6 cm",
+      "image": "redesign/media/Keychains-Pokeball.png"
+    }
+  },
+  "faq": [
+    [
+      "How do I get a price for a figure?",
+      "Open a print and select Request a price. Share the quantity and size so we can discuss a quote."
+    ],
+    [
+      "Can I request a different character or size?",
+      "Yes. Describe the character and approximate size in a custom request."
+    ],
+    [
+      "Do you accept single and bulk orders?",
+      "Yes. Include the quantity you have in mind in your enquiry."
+    ],
+    [
+      "How is shipping arranged within India?",
+      "Ask for the shipping options and estimated timing when you request your quote."
+    ],
+    [
+      "Can I share reference images for a custom print?",
+      "Yes. Add reference images to the email you send with your request."
+    ],
+    [
+      "How do I confirm an order?",
+      "Contact RedThumb3D to agree on the details after receiving the quote."
+    ]
+  ]
+}

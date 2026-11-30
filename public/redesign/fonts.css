@@ -1,0 +1,28 @@
+@font-face {
+  font-family: 'Barlow Condensed';
+  font-style: normal;
+  font-weight: 800;
+  font-display: swap;
+  src: url(media/HTxwL3I-JCGChYJ8VI-L6OO_au7B47b1_3E.woff) format('woff');
+}
+@font-face {
+  font-family: 'IBM Plex Mono';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(media/-F6qfjptAgt5VM-kVkqdyU8n3twJ8lc.woff) format('woff');
+}
+@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(media/xn7_YHE41ni1AdIRqAuZuw1Bx9mbZk7PFO_F.woff) format('woff');
+}
+@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(media/xn7_YHE41ni1AdIRqAuZuw1Bx9mbZk4aE-_F.woff) format('woff');
+}
